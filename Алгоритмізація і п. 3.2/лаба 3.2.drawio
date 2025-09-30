@@ -1,0 +1,47 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Function F Flowchart" id="flowchart1">
+    <mxGraphModel dx="31261" dy="34443" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Початок" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="300" y="40" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Введення a, b, c, x" style="parallelogram;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="270" y="120" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="x + 5 &lt; 0 &amp;&amp; c == 0 ?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="270" y="220" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="F = (1 / (a * x)) - b" style="rectangle;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="70" y="330" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="x + 5 &gt; 0 &amp;&amp; c != 0 ?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="270" y="330" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="F = (x - a) / x" style="rectangle;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="470" y="330" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="F = (10 * x) / (c - 4)" style="rectangle;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="270" y="460" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Вивести F(x, a, b, c)" style="parallelogram;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="270" y="560" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Кінець" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="300" y="660" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="2" target="3" edge="1" />
+        <mxCell id="12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="3" target="4" edge="1" />
+        <mxCell id="13" value="Так" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="4" target="5" edge="1" />
+        <mxCell id="14" value="Ні" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="4" target="6" edge="1" />
+        <mxCell id="15" value="Так" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="6" target="7" edge="1" />
+        <mxCell id="16" value="Ні" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="6" target="8" edge="1" />
+        <mxCell id="17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="5" target="9" edge="1" />
+        <mxCell id="18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="7" target="9" edge="1" />
+        <mxCell id="19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="8" target="9" edge="1" />
+        <mxCell id="20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=classic;strokeColor=#000000;" parent="1" source="9" target="10" edge="1" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
